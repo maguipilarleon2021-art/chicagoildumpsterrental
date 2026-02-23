@@ -1,0 +1,173 @@
+    <br><br><br><br>
+
+<div id="faq-section" class="faq-section-wrapper">
+
+  <style>
+    /* ============== Scoped FAQ styles ============== */
+    .faq-section-wrapper {
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #dededc 0%, #4c3461 50%, #c6ceb7 100%);
+      border-radius: 16px;
+      color: #e0e0e0;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      margin: 0 15px;
+    }
+
+    .faq-section-wrapper .faq-title {
+      text-align: center;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: antiquewhite;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      margin-bottom: 2.5rem;
+    }
+
+    .faq-section-wrapper .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .faq-section-wrapper .faq-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .faq-section-wrapper .faq-item {
+      background: rgba(255,255,255,0.92);
+      color: #222;
+      padding: 1.6rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .faq-section-wrapper .faq-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.18);
+    }
+
+    .faq-section-wrapper .faq-question {
+      margin: 0 0 0.9rem 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #0d47a1;
+      line-height: 1.35;
+    }
+
+    .faq-section-wrapper .faq-answer {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Make the image side sticky/fixed on scroll */
+    .faq-section-wrapper .faq-image-side {
+      position: sticky;
+      top: 20px; /* Adjust this value if you have a fixed navbar/header (e.g., 80px or 100px) */
+      align-self: start; /* Keeps it aligned to the top of the grid row */
+      height: fit-content; /* Prevents stretching */
+    }
+
+    .faq-section-wrapper .faq-image-side img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 16px 38px rgba(0,0,0,0.25);
+      object-fit: cover;
+    }
+
+    /* Mobile: Disable sticky behavior and revert to normal flow */
+    @media (max-width: 992px) {
+      .faq-section-wrapper .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .faq-section-wrapper .faq-title {
+        font-size: 2.1rem;
+      }
+
+      .faq-section-wrapper .faq-image-side {
+        position: static; /* No sticky on mobile */
+        top: auto;
+      }
+    }
+  </style>
+
+  <div class="faq-wrapper">
+    <h2 class="faq-title" style="font-size: 35px;">Frequently Asked Questions</h2>
+
+    <div class="faq-grid">
+      <!-- Left column - Questions & Answers -->
+      <div class="faq-content">
+        <div class="faq-item">
+          <h4 class="faq-question">1. How do I determine the right container size before I book?</h4>
+          <div class="faq-answer">
+            The most practical way is to think in terms of load volume rather than square footage. A 10-yard container handles roughly three truckloads of material, while a 20-yard unit manages closer to six. For dense materials like concrete, soil, or roofing shingles, a smaller container at a lower weight capacity often makes more sense than a large unit that exceeds its weight limit before it's visually full. Our team will help you work through this during the booking call — it's one of the most common questions we get and we're happy to walk through it.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">2. Are there weight limits on the containers, and what happens if I exceed them?</h4>
+          <div class="faq-answer">
+            Every rental includes a stated weight allowance that covers the vast majority of standard residential and construction loads. If your material exceeds that limit, an overage fee applies per ton. We disclose both the included limit and the overage rate before you book so that you can plan accordingly. Customers dealing with heavy materials like concrete or tile are encouraged to mention that upfront — we'll recommend a container configuration that accounts for the weight from the start.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">3. What items are not accepted in the dumpster?</h4>
+          <div class="faq-answer">
+            Standard prohibited materials include hazardous substances such as paint, solvents, motor oil, pesticides, asbestos-containing materials, propane tanks, and certain electronics. Tires are also excluded in most cases. General construction debris, household junk, furniture, appliances, and yard waste are all acceptable in a standard container. If there's a specific material you're unsure about, ask before you load it — we'd rather answer the question upfront than create a complication at pickup.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">4. Can I extend my rental period if the project takes longer than expected?</h4>
+          <div class="faq-answer">
+            Extensions are straightforward and available on any active rental. Contact us before your current period ends and we'll add time at a daily or weekly rate without any penalty for the adjustment. Project timelines shift — especially on renovation and construction jobs — and our rental terms are built with that reality in mind.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">5. Do you offer dumpster rental for one-day or short-term projects specifically?</h4>
+          <div class="faq-answer">
+            Yes. Our 1 day dumpster rental is available for customers who need a container for a defined, short-term project. It's priced for the actual duration rather than defaulting to a week-long rate, which makes it a practical option for quick cleanouts, single-day estate work, or fast property turnovers. Booking a short-term rental follows the same process as any other — you'll get a confirmed delivery window and a complete quote before anything is scheduled.
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center flex-nowrap pt-xl-0" style="margin-left: 100px; font-family: Verdana, Geneva, Tahoma, sans-serif">
+          <a href="tel:850-332-9639" class="btn-hover-bg btn btn-secondary text-white py-2 px-4 me-3" style="background-color: red; border: solid white; font-size:medium;">CLICK HERE TO CALL US (850) 332-9639</a>
+        </div>
+      </div>
+
+      <!-- Right column - Image (now sticky on desktop) -->
+      <div class="faq-image-side">
+        <img src="../static/img/lockley.jpg" alt="Dumpster Rental Unit" />
+      </div>
+    </div>
+  </div>
+</div>
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
